@@ -1,6 +1,6 @@
 ## The ILI9341 Touch Display
 
-![ILI9341_Display](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/e59d01d2-7286-4137-9bae-aaf23b812fa6)
+![ILI9341_Display](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/529b2a5a-5abf-4818-aec9-3cf9c8331824)
 
 The ILI9341 TFT Touch Display is techncially not part of the clock project.  It does not connect to the clock nor use or rely on the clock for its display functionality.  The only thing it shares in common with the clock is the 5V power supply.
 
