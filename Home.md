@@ -1,6 +1,6 @@
 ## Overview and Caveats
 
-![ClockFace_Final_Github2](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/57a7d127-6223-4b32-a715-53b4ede319d6)
+![ClockFace_Final_Github2](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/abf23fb2-5731-4582-8ca0-23eceffbf76a)
 
 This project was originally designed to show potential uses for the MCP23017 port expander with ESP boards.  It resulted in the creation of my first PCB.  However, this repo is only being provided as an example of how code could be used for both the MCP23017 and to control a clock or series of outputs as shown above.
 
