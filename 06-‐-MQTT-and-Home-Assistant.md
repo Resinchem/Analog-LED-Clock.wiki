@@ -42,6 +42,9 @@ While Home Assistant will be used as the source for sending commands and receivi
 
  ### Home Asssistant
 
+![HomeAssistant_Dashboard](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/a50616c0-5495-4463-825f-f666d3998ce7)
+
+
 As currently written, MQTT and Home Assistant (or other automation system capable of publishing the time to MQTT each minute) is required.  The clock does not have its own real-time clock module or other method of keeping time, other than the Arduino millis() function, which will not maintain time accuracy over longer periods.  It would be a fairly minimal modification to the code to use something like an NTP server to get the time and to periodically re-sync it.  If that change is made, then MQTT and Home Assistant would be entirely optional.
 
 But Home Assistant does provide a nice interface for sending MQTT commands to control and change some of the options of the clock.  See the /homeassistant folder for examples of integrating the clock and a sample dashboard, along with the YAML necessary to create it.  This also includes some example automations, such as turning the LEDs off and on with the room lights, and an example of how to publish the time to MQTT each minute.
