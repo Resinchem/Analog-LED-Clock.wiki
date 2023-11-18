@@ -14,7 +14,7 @@ After completing the initial upload via USB, it is possible to then update the m
 - Verify you have the right board selected
 - For the port, select the network port 'ota_host_name at *your-controller-ip-address*' (ota_host_name is the name you defined in the Settings file)
 
-![Arduino_OTA](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/7e6696c6-d363-4107-b973-5b293ff5bf66)
+![Arduino_OTA](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/772ceba6-bb5a-4ed8-b72e-af834ed6e7c9)
 
 If you do not see the controller IP address listed under network ports, see the mDNS prerequisites above.  You might also try restarting the controller and relaunching the Arduino IDE.  I have found that on occasion, the port disappears.  But a restart of the controller generally resolves this issue.  You may also need to increase the ```ota_boot_time_window``` in the settings file (see the Credentials and Settings wiki topic).
 
@@ -22,11 +22,11 @@ If you do not see the controller IP address listed under network ports, see the 
 - Open a web browser and enter the IP address of your controller followed by /otaupdate (**example:** *http:\//192.168.1.215/otaupdate*)
 - The web browser should return a message that the controller is ready to accept an upload:
 
-![Web_OTA](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/3442f22b-9b7d-48bd-8b21-0000eb700c4e)
+![Web_OTA](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/53e21922-a331-45d0-b012-637365d952b6)
 
 If connected to your controller, the clock will also indicate that it is ready to accept an upload by lighting up the 12, 3, 6 and 9 o'clock hour LEDs:
 
-![Clock_OTA](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/24264041-2581-42d2-88e0-5a2bd4011167)
+![Clock_OTA](https://github.com/Resinchem/Analog-LED-Clock/assets/55962781/9c17fccf-a1ac-4a82-a472-6910fd44993a)
 
 - Click the Upload button in the Arduino IDE to upload your new file.  If a successful connection is made, the output window of the IDE should show Uploading..........
 - After the upload completes, the controller will automatically reboot and execute your new code.
