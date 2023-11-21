@@ -15,6 +15,7 @@ While Home Assistant will be used as the source for sending commands and receivi
  ```MQTT_TOPIC_SUB/sweep```| ON or OFF |Enables or disables minute LED sweep mode (only applicable when display mode is 0. Ignored for other display modes)
  ```MQTT_TOPIC_SUB/blink```| ON or OFF|Enables or disables the blinking of the current minute LED (all modes)
  ```MQTT_TOPIC_SUB/leds```|ON or OFF|Turns all LEDs off or on.  Clock continues to run when LEDs are off and current time will be displayed when LEDs are toggled back on.
+ ```MQTT_TOPIC_SUB/test```| 1 |*New v1.02* - Run the LED test.  Clock will return to previous time display after test.  Payload can be any value.
  
  *Special Command Topic* (````MQTT_TOPIC_SUB2````) The default is: stat/tm1638
 
