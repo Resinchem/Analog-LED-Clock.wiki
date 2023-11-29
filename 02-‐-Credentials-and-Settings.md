@@ -14,7 +14,7 @@ _All values, except for MQTTPORT should be enclosed in double-quote marks. Just 
 | SID   | "YOUR_WIFI_SSID" |Enter your wifi SSID or name
 | PW    | "YOUR_WIFI_PASSWORD"|Enter the password for your Wifi
 | MQTTUSERNAME | "MQTT_USER" |Enter the user name for your MQTT broker
-| MQTTPASSWORD | "MQTT_PASSWORD" |Enter the password for your MQTT broker
+| MQTTPWD | "MQTT_PASSWORD" |Enter the password for your MQTT broker
 | MQTTSERVER | "192.168.1.108" |Enter the IP address or URL for your MQTT broker
 | MQTTPORT | 1883 |Enter the port for the MQTT broker.  By default this is 1883 and should not be quoted
 | AP_SSID | "analog_clock" |Enter the SSID the ESP32 will broadcast if it cannot connect to wifi
